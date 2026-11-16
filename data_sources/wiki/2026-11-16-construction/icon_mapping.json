@@ -1,0 +1,526 @@
+{
+  "Desc_Beam_Cross_C": {
+    "assetPath": "assets/images/Cross_Beam.webp",
+    "wikiFile": "File:Cross Beam.png"
+  },
+  "Desc_BigGarageDoor_16x8_C": {
+    "assetPath": "assets/images/Roll_Up_Gate_(FICSIT).webp",
+    "wikiFile": "File:Roll-Up Gate (FICSIT).png"
+  },
+  "Desc_BigGarageDoor_16x8_Concrete_C": {
+    "assetPath": "assets/images/Roll_Up_Gate_(Concrete).webp",
+    "wikiFile": "File:Roll-Up Gate (Concrete).png"
+  },
+  "Desc_BigGarageDoor_16x8_Steel_C": {
+    "assetPath": "assets/images/Roll_Up_Gate_(Steel).webp",
+    "wikiFile": "File:Roll-Up Gate (Steel).png"
+  },
+  "Desc_Concrete_Barrier_01_C": {
+    "assetPath": "assets/images/Road_Barrier.webp",
+    "wikiFile": "File:Road Barrier.png"
+  },
+  "Desc_FluidTruckStation_C": {
+    "assetPath": "assets/images/Fluid_Truck_Station.webp",
+    "wikiFile": "File:Fluid Truck Station.png"
+  },
+  "Desc_FluidTruck_C": {
+    "assetPath": "assets/images/Fluid_Truck.webp",
+    "wikiFile": "File:Fluid Truck.png"
+  },
+  "Desc_GeneratorGeoThermal_C": {
+    "assetPath": "assets/images/Geothermal_Generator.webp",
+    "wikiFile": "File:Geothermal Generator.png"
+  },
+  "Desc_GolfCartGold_C": {
+    "assetPath": "assets/images/Golden_Factory_Cart.webp",
+    "wikiFile": "File:Golden Factory Cart.png"
+  },
+  "Desc_GolfCart_C": {
+    "assetPath": "assets/images/Factory_Cart.webp",
+    "wikiFile": "File:Factory Cart.png"
+  },
+  "Desc_InvertedRamp_DCorner_Asphalt_8x1_C": {
+    "assetPath": "assets/images/Inv._Down_Corner_4m_(Asphalt).webp",
+    "wikiFile": "File:Inv. Down Corner 4m (Asphalt).png"
+  },
+  "Desc_InvertedRamp_DCorner_Asphalt_8x2_C": {
+    "assetPath": "assets/images/Inv._Down_Corner_4m_(Asphalt).webp",
+    "wikiFile": "File:Inv. Down Corner 4m (Asphalt).png"
+  },
+  "Desc_InvertedRamp_DCorner_Asphalt_8x4_C": {
+    "assetPath": "assets/images/Inv._Down_Corner_4m_(Asphalt).webp",
+    "wikiFile": "File:Inv. Down Corner 4m (Asphalt).png"
+  },
+  "Desc_PipelineJunction_T_C": {
+    "assetPath": "assets/images/Pipeline_T-Junction.webp",
+    "wikiFile": "File:Pipeline T-Junction.png"
+  },
+  "Desc_PortalPotty_C": {
+    "assetPath": "assets/images/SPWN.webp",
+    "wikiFile": "File:SPWN.png"
+  },
+  "Desc_QuarterPipeInCorner_Concrete_8x4_C": {
+    "assetPath": "assets/images/Inner_Corner_Quarter_Pipe_(Concrete).webp",
+    "wikiFile": "File:Inner Corner Quarter Pipe (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Concrete).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Concrete).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Concrete).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Coated).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Coated).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C": {
+    "assetPath": "assets/images/Inner_Corner_Extension_4m_(Coated).webp",
+    "wikiFile": "File:Inner Corner Extension 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Concrete).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Concrete).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Concrete).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Coated).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Coated).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C": {
+    "assetPath": "assets/images/Outer_Corner_Extension_4m_(Coated).webp",
+    "wikiFile": "File:Outer Corner Extension 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddle_Asphalt_8x1_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Asphalt).webp",
+    "wikiFile": "File:Half Foundation 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddle_Asphalt_8x2_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Asphalt).webp",
+    "wikiFile": "File:Half Foundation 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddle_Asphalt_8x4_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Asphalt).webp",
+    "wikiFile": "File:Half Foundation 4m (Asphalt).png"
+  },
+  "Desc_QuarterPipeMiddle_Concrete_8x1_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Concrete).webp",
+    "wikiFile": "File:Half Foundation 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddle_Concrete_8x2_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Concrete).webp",
+    "wikiFile": "File:Half Foundation 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddle_Concrete_8x4_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Concrete).webp",
+    "wikiFile": "File:Half Foundation 4m (Concrete).png"
+  },
+  "Desc_QuarterPipeMiddle_Ficsit_4x1_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(FICSIT).webp",
+    "wikiFile": "File:Half Foundation 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddle_Ficsit_4x2_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(FICSIT).webp",
+    "wikiFile": "File:Half Foundation 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddle_Ficsit_4x4_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(FICSIT).webp",
+    "wikiFile": "File:Half Foundation 4m (FICSIT).png"
+  },
+  "Desc_QuarterPipeMiddle_Grip_8x1_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Half Foundation 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddle_Grip_8x2_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Half Foundation 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddle_Grip_8x4_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Half Foundation 4m (Grip Metal).png"
+  },
+  "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Coated).webp",
+    "wikiFile": "File:Half Foundation 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Coated).webp",
+    "wikiFile": "File:Half Foundation 4m (Coated).png"
+  },
+  "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C": {
+    "assetPath": "assets/images/Half_Foundation_4m_(Coated).webp",
+    "wikiFile": "File:Half Foundation 4m (Coated).png"
+  },
+  "Desc_Ramp_Asphalt_8x1_C": {
+    "assetPath": "assets/images/Ramp_4m_(Asphalt).webp",
+    "wikiFile": "File:Ramp 4m (Asphalt).png"
+  },
+  "Desc_Ramp_Asphalt_8x2_C": {
+    "assetPath": "assets/images/Ramp_4m_(Asphalt).webp",
+    "wikiFile": "File:Ramp 4m (Asphalt).png"
+  },
+  "Desc_Ramp_Asphalt_8x4_C": {
+    "assetPath": "assets/images/Ramp_4m_(Asphalt).webp",
+    "wikiFile": "File:Ramp 4m (Asphalt).png"
+  },
+  "Desc_Ramp_Concrete_8x1_C": {
+    "assetPath": "assets/images/Ramp_4m_(Concrete).webp",
+    "wikiFile": "File:Ramp 4m (Concrete).png"
+  },
+  "Desc_Ramp_Concrete_8x2_C": {
+    "assetPath": "assets/images/Ramp_4m_(Concrete).webp",
+    "wikiFile": "File:Ramp 4m (Concrete).png"
+  },
+  "Desc_Ramp_Concrete_8x4_C": {
+    "assetPath": "assets/images/Ramp_4m_(Concrete).webp",
+    "wikiFile": "File:Ramp 4m (Concrete).png"
+  },
+  "Desc_Ramp_Metal_8x1_C": {
+    "assetPath": "assets/images/Ramp_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Ramp 4m (Grip Metal).png"
+  },
+  "Desc_Ramp_Metal_8x2_C": {
+    "assetPath": "assets/images/Ramp_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Ramp 4m (Grip Metal).png"
+  },
+  "Desc_Ramp_Metal_8x4_C": {
+    "assetPath": "assets/images/Ramp_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Ramp 4m (Grip Metal).png"
+  },
+  "Desc_Ramp_Polished_8x1_C": {
+    "assetPath": "assets/images/Ramp_4m_(Coated).webp",
+    "wikiFile": "File:Ramp 4m (Coated).png"
+  },
+  "Desc_Ramp_Polished_8x2_C": {
+    "assetPath": "assets/images/Ramp_4m_(Coated).webp",
+    "wikiFile": "File:Ramp 4m (Coated).png"
+  },
+  "Desc_Ramp_Polished_8x4_C": {
+    "assetPath": "assets/images/Ramp_4m_(Coated).webp",
+    "wikiFile": "File:Ramp 4m (Coated).png"
+  },
+  "Desc_Roof_Metal_InCorner_01_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_1m_(Steel).webp",
+    "wikiFile": "File:Inner Corner Roof 1m (Steel).png"
+  },
+  "Desc_Roof_Metal_InCorner_02_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_2m_(Steel).webp",
+    "wikiFile": "File:Inner Corner Roof 2m (Steel).png"
+  },
+  "Desc_Roof_Metal_InCorner_03_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_4m_(Steel).webp",
+    "wikiFile": "File:Inner Corner Roof 4m (Steel).png"
+  },
+  "Desc_Roof_Metal_OutCorner_01_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_1m_(Steel).webp",
+    "wikiFile": "File:Outer Corner Roof 1m (Steel).png"
+  },
+  "Desc_Roof_Metal_OutCorner_02_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_2m_(Steel).webp",
+    "wikiFile": "File:Outer Corner Roof 2m (Steel).png"
+  },
+  "Desc_Roof_Metal_OutCorner_03_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_4m_(Steel).webp",
+    "wikiFile": "File:Outer Corner Roof 4m (Steel).png"
+  },
+  "Desc_Roof_Orange_InCorner_01_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_1m_(FICSIT).webp",
+    "wikiFile": "File:Inner Corner Roof 1m (FICSIT).png"
+  },
+  "Desc_Roof_Orange_InCorner_02_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_2m_(FICSIT).webp",
+    "wikiFile": "File:Inner Corner Roof 2m (FICSIT).png"
+  },
+  "Desc_Roof_Orange_InCorner_03_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_4m_(FICSIT).webp",
+    "wikiFile": "File:Inner Corner Roof 4m (FICSIT).png"
+  },
+  "Desc_Roof_Orange_OutCorner_01_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_1m_(FICSIT).webp",
+    "wikiFile": "File:Outer Corner Roof 1m (FICSIT).png"
+  },
+  "Desc_Roof_Orange_OutCorner_02_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_2m_(FICSIT).webp",
+    "wikiFile": "File:Outer Corner Roof 2m (FICSIT).png"
+  },
+  "Desc_Roof_Orange_OutCorner_03_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_4m_(FICSIT).webp",
+    "wikiFile": "File:Outer Corner Roof 4m (FICSIT).png"
+  },
+  "Desc_Roof_Tar_InCorner_01_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_1m_(Tar).webp",
+    "wikiFile": "File:Inner Corner Roof 1m (Tar).png"
+  },
+  "Desc_Roof_Tar_InCorner_02_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_2m_(Tar).webp",
+    "wikiFile": "File:Inner Corner Roof 2m (Tar).png"
+  },
+  "Desc_Roof_Tar_InCorner_03_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_4m_(Tar).webp",
+    "wikiFile": "File:Inner Corner Roof 4m (Tar).png"
+  },
+  "Desc_Roof_Tar_OutCorner_01_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_1m_(Tar).webp",
+    "wikiFile": "File:Outer Corner Roof 1m (Tar).png"
+  },
+  "Desc_Roof_Tar_OutCorner_02_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_2m_(Tar).webp",
+    "wikiFile": "File:Outer Corner Roof 2m (Tar).png"
+  },
+  "Desc_Roof_Tar_OutCorner_03_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_4m_(Tar).webp",
+    "wikiFile": "File:Outer Corner Roof 4m (Tar).png"
+  },
+  "Desc_Roof_Window_02_C": {
+    "assetPath": "assets/images/Glass_Roof_1m.webp",
+    "wikiFile": "File:Glass Roof 1m.png"
+  },
+  "Desc_Roof_Window_InCorner_01_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_1m_(Glass).webp",
+    "wikiFile": "File:Inner Corner Roof 1m (Glass).png"
+  },
+  "Desc_Roof_Window_InCorner_02_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_2m_(Glass).webp",
+    "wikiFile": "File:Inner Corner Roof 2m (Glass).png"
+  },
+  "Desc_Roof_Window_InCorner_03_C": {
+    "assetPath": "assets/images/Inner_Corner_Roof_4m_(Glass).webp",
+    "wikiFile": "File:Inner Corner Roof 4m (Glass).png"
+  },
+  "Desc_Roof_Window_OutCorner_01_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_1m_(Glass).webp",
+    "wikiFile": "File:Outer Corner Roof 1m (Glass).png"
+  },
+  "Desc_Roof_Window_OutCorner_02_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_2m_(Glass).webp",
+    "wikiFile": "File:Outer Corner Roof 2m (Glass).png"
+  },
+  "Desc_Roof_Window_OutCorner_03_C": {
+    "assetPath": "assets/images/Outer_Corner_Roof_4m_(Glass).webp",
+    "wikiFile": "File:Outer Corner Roof 4m (Glass).png"
+  },
+  "Desc_Stair_Asphalt_8x1_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Asphalt).webp",
+    "wikiFile": "File:Foundation Stair 4m (Asphalt).png"
+  },
+  "Desc_Stair_Asphalt_8x2_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Asphalt).webp",
+    "wikiFile": "File:Foundation Stair 4m (Asphalt).png"
+  },
+  "Desc_Stair_Asphalt_8x4_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Asphalt).webp",
+    "wikiFile": "File:Foundation Stair 4m (Asphalt).png"
+  },
+  "Desc_Stair_Concrete_8x1_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Concrete).webp",
+    "wikiFile": "File:Foundation Stair 4m (Concrete).png"
+  },
+  "Desc_Stair_Concrete_8x2_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Concrete).webp",
+    "wikiFile": "File:Foundation Stair 4m (Concrete).png"
+  },
+  "Desc_Stair_Concrete_8x4_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Concrete).webp",
+    "wikiFile": "File:Foundation Stair 4m (Concrete).png"
+  },
+  "Desc_Stair_FicsitSet_8x1_01_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(FICSIT).webp",
+    "wikiFile": "File:Foundation Stair 4m (FICSIT).png"
+  },
+  "Desc_Stair_FicsitSet_8x2_01_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(FICSIT).webp",
+    "wikiFile": "File:Foundation Stair 4m (FICSIT).png"
+  },
+  "Desc_Stair_FicsitSet_8x4_01_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(FICSIT).webp",
+    "wikiFile": "File:Foundation Stair 4m (FICSIT).png"
+  },
+  "Desc_Stair_GripMetal_8x1_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Foundation Stair 4m (Grip Metal).png"
+  },
+  "Desc_Stair_GripMetal_8x2_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Foundation Stair 4m (Grip Metal).png"
+  },
+  "Desc_Stair_GripMetal_8x4_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Grip_Metal).webp",
+    "wikiFile": "File:Foundation Stair 4m (Grip Metal).png"
+  },
+  "Desc_Stair_PolishedConcrete_8x1_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Coated).webp",
+    "wikiFile": "File:Foundation Stair 4m (Coated).png"
+  },
+  "Desc_Stair_PolishedConcrete_8x2_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Coated).webp",
+    "wikiFile": "File:Foundation Stair 4m (Coated).png"
+  },
+  "Desc_Stair_PolishedConcrete_8x4_C": {
+    "assetPath": "assets/images/Foundation_Stair_4m_(Coated).webp",
+    "wikiFile": "File:Foundation Stair 4m (Coated).png"
+  },
+  "Desc_VehiclePath_Explorer_C": {
+    "assetPath": "assets/images/Explorer_Vehicle_Path.webp",
+    "wikiFile": "File:Explorer Vehicle Path.png"
+  },
+  "Desc_VehiclePath_FactoryCart_C": {
+    "assetPath": "assets/images/Factory_Cart_Vehicle_Path.webp",
+    "wikiFile": "File:Factory Cart Vehicle Path.png"
+  },
+  "Desc_VehiclePath_Tractor_C": {
+    "assetPath": "assets/images/Tractor_Vehicle_Path.webp",
+    "wikiFile": "File:Tractor Vehicle Path.png"
+  },
+  "Desc_VehiclePath_Truck_C": {
+    "assetPath": "assets/images/Truck_Vehicle_Path.webp",
+    "wikiFile": "File:Truck Vehicle Path.png"
+  },
+  "Desc_VehiclePath_Universal_C": {
+    "assetPath": "assets/images/Universal_Vehicle_Path.webp",
+    "wikiFile": "File:Universal Vehicle Path.png"
+  },
+  "Desc_WalkwayCross_C": {
+    "assetPath": "assets/images/Walkway_Crossing.webp",
+    "wikiFile": "File:Walkway Crossing.png"
+  },
+  "Desc_WalkwayStraight_C": {
+    "assetPath": "assets/images/Walkway_Straight.webp",
+    "wikiFile": "File:Walkway Straight.png"
+  },
+  "Desc_WalkwayT_C": {
+    "assetPath": "assets/images/Walkway_T-Crossing.webp",
+    "wikiFile": "File:Walkway T-Crossing.png"
+  },
+  "Desc_WalkwayTurn_C": {
+    "assetPath": "assets/images/Walkway_Turn.webp",
+    "wikiFile": "File:Walkway Turn.png"
+  },
+  "Desc_Wall_Window_8x4_01_C": {
+    "assetPath": "assets/images/Single_Window_(FICSIT).webp",
+    "wikiFile": "File:Single Window (FICSIT).png"
+  },
+  "Desc_Wall_Window_8x4_02_C": {
+    "assetPath": "assets/images/Frame_Window_(FICSIT).webp",
+    "wikiFile": "File:Frame Window (FICSIT).png"
+  },
+  "Desc_Wall_Window_8x4_04_C": {
+    "assetPath": "assets/images/Reinforced_Window_(FICSIT).webp",
+    "wikiFile": "File:Reinforced Window (FICSIT).png"
+  },
+  "Desc_XmasDataCartridge1_C": {
+    "assetPath": "assets/images/FICSMAS_Data_Cartridge.webp",
+    "wikiFile": "File:FICSMAS Data Cartridge.png"
+  },
+  "Desc_XmasDataCartridge2_C": {
+    "assetPath": "assets/images/FICSMAS_Data_Cartridge.webp",
+    "wikiFile": "File:FICSMAS Data Cartridge.png"
+  },
+  "Desc_XmasDataCartridge3_C": {
+    "assetPath": "assets/images/FICSMAS_Data_Cartridge.webp",
+    "wikiFile": "File:FICSMAS Data Cartridge.png"
+  },
+  "Desc_XmasDataCartridge4_C": {
+    "assetPath": "assets/images/FICSMAS_Data_Cartridge.webp",
+    "wikiFile": "File:FICSMAS Data Cartridge.png"
+  },
+  "Foundation_ConcretePolished_8x2_C": {
+    "assetPath": "assets/images/Foundation_4m_(Coated).webp",
+    "wikiFile": "File:Foundation 4m (Coated).png"
+  },
+  "Foundation_ConcretePolished_8x4_C": {
+    "assetPath": "assets/images/Foundation_4m_(Coated).webp",
+    "wikiFile": "File:Foundation 4m (Coated).png"
+  }
+}

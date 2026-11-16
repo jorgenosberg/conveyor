@@ -233,7 +233,7 @@ class RecipeProductionInfo extends StatelessWidget {
 class _FlowSection extends StatelessWidget {
   final String title;
   final List<RecipeItem> items;
-  final int duration;
+  final num duration;
   final void Function(RecipeItem item)? onItemTap;
 
   const _FlowSection({

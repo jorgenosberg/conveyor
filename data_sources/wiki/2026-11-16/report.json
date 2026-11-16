@@ -1,0 +1,1489 @@
+{
+  "changes": {
+    "buildings": {
+      "added": [],
+      "changed": {
+        "Desc_BigGarageDoor_16x8_C": {
+          "assetPath": {
+            "after": "assets/images/Roll_Up_Gate_(FICSIT).webp",
+            "before": "assets/images/Roll-Up_Gate.webp"
+          }
+        },
+        "Desc_BigGarageDoor_16x8_Concrete_C": {
+          "assetPath": {
+            "after": "assets/images/Roll_Up_Gate_(Concrete).webp",
+            "before": "assets/images/Roll-Up_Gate_(Concrete).webp"
+          }
+        },
+        "Desc_BigGarageDoor_16x8_Steel_C": {
+          "assetPath": {
+            "after": "assets/images/Roll_Up_Gate_(Steel).webp",
+            "before": "assets/images/Roll-Up_Gate_(Steel).webp"
+          }
+        },
+        "Desc_Concrete_Barrier_01_C": {
+          "assetPath": {
+            "after": "assets/images/Road_Barrier.webp",
+            "before": "assets/images/Road_Barrier_(Concrete).webp"
+          }
+        },
+        "Desc_InvertedRamp_DCorner_Asphalt_8x1_C": {
+          "assetPath": {
+            "after": "assets/images/Inv._Down_Corner_4m_(Asphalt).webp",
+            "before": "assets/images/Inverted_Down_Corner_(1m)_(Asphalt).webp"
+          }
+        },
+        "Desc_InvertedRamp_DCorner_Asphalt_8x2_C": {
+          "assetPath": {
+            "after": "assets/images/Inv._Down_Corner_4m_(Asphalt).webp",
+            "before": "assets/images/Inverted_Down_Corner_(2m)_(Asphalt).webp"
+          }
+        },
+        "Desc_InvertedRamp_DCorner_Asphalt_8x4_C": {
+          "assetPath": {
+            "after": "assets/images/Inv._Down_Corner_4m_(Asphalt).webp",
+            "before": "assets/images/Inverted_Down_Corner_(4m)_(Asphalt).webp"
+          }
+        },
+        "Desc_Ramp_Asphalt_8x1_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Asphalt).webp",
+            "before": "assets/images/Ramp_(1m)_(Asphalt).webp"
+          }
+        },
+        "Desc_Ramp_Asphalt_8x2_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Asphalt).webp",
+            "before": "assets/images/Ramp_(2m)_(Asphalt).webp"
+          }
+        },
+        "Desc_Ramp_Asphalt_8x4_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Asphalt).webp",
+            "before": "assets/images/Ramp_(4m)_(Asphalt).webp"
+          }
+        },
+        "Desc_Ramp_Concrete_8x1_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Concrete).webp",
+            "before": "assets/images/Ramp_(1m)_(Concrete).webp"
+          }
+        },
+        "Desc_Ramp_Concrete_8x2_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Concrete).webp",
+            "before": "assets/images/Ramp_(2m)_(Concrete).webp"
+          }
+        },
+        "Desc_Ramp_Concrete_8x4_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Concrete).webp",
+            "before": "assets/images/Ramp_(4m)_(Concrete).webp"
+          }
+        },
+        "Desc_Ramp_Metal_8x1_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Grip_Metal).webp",
+            "before": "assets/images/Ramp_(1m)_(Metal).webp"
+          }
+        },
+        "Desc_Ramp_Metal_8x2_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Grip_Metal).webp",
+            "before": "assets/images/Ramp_(2m)_(Metal).webp"
+          }
+        },
+        "Desc_Ramp_Metal_8x4_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Grip_Metal).webp",
+            "before": "assets/images/Ramp_(4m)_(Metal).webp"
+          }
+        },
+        "Desc_Ramp_Polished_8x1_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Coated).webp",
+            "before": "assets/images/Ramp_(1m)_(Polished).webp"
+          }
+        },
+        "Desc_Ramp_Polished_8x2_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Coated).webp",
+            "before": "assets/images/Ramp_(2m)_(Polished).webp"
+          }
+        },
+        "Desc_Ramp_Polished_8x4_C": {
+          "assetPath": {
+            "after": "assets/images/Ramp_4m_(Coated).webp",
+            "before": "assets/images/Ramp_(4m)_(Polished).webp"
+          }
+        },
+        "Desc_Roof_Metal_InCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_1m_(Steel).webp",
+            "before": "assets/images/Inner_Corner_Roof_(1m)_(Metal).webp"
+          }
+        },
+        "Desc_Roof_Metal_InCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_2m_(Steel).webp",
+            "before": "assets/images/Inner_Corner_Roof_(2m)_(Metal).webp"
+          }
+        },
+        "Desc_Roof_Metal_InCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_4m_(Steel).webp",
+            "before": "assets/images/Inner_Corner_Roof_(4m)_(Metal).webp"
+          }
+        },
+        "Desc_Roof_Metal_OutCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_1m_(Steel).webp",
+            "before": "assets/images/Outer_Corner_Roof_(1m)_(Metal).webp"
+          }
+        },
+        "Desc_Roof_Metal_OutCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_2m_(Steel).webp",
+            "before": "assets/images/Outer_Corner_Roof_(2m)_(Metal).webp"
+          }
+        },
+        "Desc_Roof_Metal_OutCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_4m_(Steel).webp",
+            "before": "assets/images/Outer_Corner_Roof_(4m)_(Metal).webp"
+          }
+        },
+        "Desc_Roof_Orange_InCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_1m_(FICSIT).webp",
+            "before": "assets/images/Inner_Corner_Roof_(1m).webp"
+          }
+        },
+        "Desc_Roof_Orange_InCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_2m_(FICSIT).webp",
+            "before": "assets/images/Inner_Corner_Roof_(2m).webp"
+          }
+        },
+        "Desc_Roof_Orange_InCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_4m_(FICSIT).webp",
+            "before": "assets/images/Inner_Corner_Roof_(4m).webp"
+          }
+        },
+        "Desc_Roof_Orange_OutCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_1m_(FICSIT).webp",
+            "before": "assets/images/Outer_Corner_Roof_(1m).webp"
+          }
+        },
+        "Desc_Roof_Orange_OutCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_2m_(FICSIT).webp",
+            "before": "assets/images/Outer_Corner_Roof_(2m).webp"
+          }
+        },
+        "Desc_Roof_Orange_OutCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_4m_(FICSIT).webp",
+            "before": "assets/images/Outer_Corner_Roof_(4m).webp"
+          }
+        },
+        "Desc_Roof_Tar_InCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_1m_(Tar).webp",
+            "before": "assets/images/Inner_Corner_Roof_(1m)_(Tar).webp"
+          }
+        },
+        "Desc_Roof_Tar_InCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_2m_(Tar).webp",
+            "before": "assets/images/Inner_Corner_Roof_(2m)_(Tar).webp"
+          }
+        },
+        "Desc_Roof_Tar_InCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_4m_(Tar).webp",
+            "before": "assets/images/Inner_Corner_Roof_(4m)_(Tar).webp"
+          }
+        },
+        "Desc_Roof_Tar_OutCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_1m_(Tar).webp",
+            "before": "assets/images/Outer_Corner_Roof_(1m)_(Tar).webp"
+          }
+        },
+        "Desc_Roof_Tar_OutCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_2m_(Tar).webp",
+            "before": "assets/images/Outer_Corner_Roof_(2m)_(Tar).webp"
+          }
+        },
+        "Desc_Roof_Tar_OutCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_4m_(Tar).webp",
+            "before": "assets/images/Outer_Corner_Roof_(4m)_(Tar).webp"
+          }
+        },
+        "Desc_Roof_Window_02_C": {
+          "assetPath": {
+            "after": "assets/images/Glass_Roof_1m.webp",
+            "before": "assets/images/Roof_(1m)_(Window).webp"
+          }
+        },
+        "Desc_Roof_Window_InCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_1m_(Glass).webp",
+            "before": "assets/images/Inner_Corner_Roof_(1m)_(Window).webp"
+          }
+        },
+        "Desc_Roof_Window_InCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_2m_(Glass).webp",
+            "before": "assets/images/Inner_Corner_Roof_(2m)_(Window).webp"
+          }
+        },
+        "Desc_Roof_Window_InCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Inner_Corner_Roof_4m_(Glass).webp",
+            "before": "assets/images/Inner_Corner_Roof_(4m)_(Window).webp"
+          }
+        },
+        "Desc_Roof_Window_OutCorner_01_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_1m_(Glass).webp",
+            "before": "assets/images/Outer_Corner_Roof_(1m)_(Window).webp"
+          }
+        },
+        "Desc_Roof_Window_OutCorner_02_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_2m_(Glass).webp",
+            "before": "assets/images/Outer_Corner_Roof_(2m)_(Window).webp"
+          }
+        },
+        "Desc_Roof_Window_OutCorner_03_C": {
+          "assetPath": {
+            "after": "assets/images/Outer_Corner_Roof_4m_(Glass).webp",
+            "before": "assets/images/Outer_Corner_Roof_(4m)_(Window).webp"
+          }
+        },
+        "Desc_WalkwayCross_C": {
+          "assetPath": {
+            "after": "assets/images/Walkway_Crossing.webp",
+            "before": "assets/images/Walkway_Intersection.webp"
+          }
+        },
+        "Desc_WalkwayStraight_C": {
+          "assetPath": {
+            "after": "assets/images/Walkway_Straight.webp",
+            "before": "assets/images/Straight_Walkway.webp"
+          }
+        },
+        "Desc_WalkwayT_C": {
+          "assetPath": {
+            "after": "assets/images/Walkway_T-Crossing.webp",
+            "before": "assets/images/Walkway_T-Junction.webp"
+          }
+        },
+        "Desc_WalkwayTurn_C": {
+          "assetPath": {
+            "after": "assets/images/Walkway_Turn.webp",
+            "before": "assets/images/Walkway_Corner.webp"
+          }
+        },
+        "Desc_Wall_Window_8x4_01_C": {
+          "assetPath": {
+            "after": "assets/images/Single_Window_(FICSIT).webp",
+            "before": "assets/images/Single_Window.webp"
+          }
+        },
+        "Desc_Wall_Window_8x4_02_C": {
+          "assetPath": {
+            "after": "assets/images/Frame_Window_(FICSIT).webp",
+            "before": "assets/images/Frame_Window.webp"
+          }
+        },
+        "Desc_Wall_Window_8x4_04_C": {
+          "assetPath": {
+            "after": "assets/images/Reinforced_Window_(FICSIT).webp",
+            "before": "assets/images/Reinforced_Window_(Window).webp"
+          }
+        },
+        "Foundation_ConcretePolished_8x2_C": {
+          "assetPath": {
+            "after": "assets/images/Foundation_4m_(Coated).webp",
+            "before": "assets/images/Foundation_(2_m)_(Polished).webp"
+          }
+        },
+        "Foundation_ConcretePolished_8x4_C": {
+          "assetPath": {
+            "after": "assets/images/Foundation_4m_(Coated).webp",
+            "before": "assets/images/Foundation_(4_m)_(Polished).webp"
+          }
+        }
+      },
+      "removed": []
+    },
+    "items": {
+      "added": [],
+      "changed": {
+        "Desc_GolfCartGold_C": {
+          "assetPath": {
+            "after": "assets/images/Golden_Factory_Cart.webp",
+            "before": "assets/images/Golden_Factory_Cart™.webp"
+          }
+        },
+        "Desc_GolfCart_C": {
+          "assetPath": {
+            "after": "assets/images/Factory_Cart.webp",
+            "before": "assets/images/Factory_Cart™.webp"
+          }
+        },
+        "Desc_XmasDataCartridge1_C": {
+          "assetPath": {
+            "after": "assets/images/FICSMAS_Data_Cartridge.webp",
+            "before": "assets/images/FICSMAS_Data_Cartridge_Day_1.webp"
+          }
+        },
+        "Desc_XmasDataCartridge2_C": {
+          "assetPath": {
+            "after": "assets/images/FICSMAS_Data_Cartridge.webp",
+            "before": "assets/images/FICSMAS_Data_Cartridge_Day_4.webp"
+          }
+        },
+        "Desc_XmasDataCartridge3_C": {
+          "assetPath": {
+            "after": "assets/images/FICSMAS_Data_Cartridge.webp",
+            "before": "assets/images/FICSMAS_Data_Cartridge_Day_8.webp"
+          }
+        },
+        "Desc_XmasDataCartridge4_C": {
+          "assetPath": {
+            "after": "assets/images/FICSMAS_Data_Cartridge.webp",
+            "before": "assets/images/FICSMAS_Data_Cartridge_Day_14.webp"
+          }
+        }
+      },
+      "removed": []
+    },
+    "recipes": {
+      "added": [],
+      "changed": {},
+      "removed": []
+    }
+  },
+  "errors": [],
+  "fractionalRecipes": [
+    "Recipe_Alternate_RocketFuel_Nitro_C",
+    "Recipe_Battery_C"
+  ],
+  "missingImages": [],
+  "notes": [
+    "Game version is unverified; wiki revision dates are not game versions.",
+    "Wiki quantities are preserved, with no additional fluid conversion.",
+    "Approved construction gaps retain the app's fallback names and images."
+  ],
+  "referenceIssues": [
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeInCorner_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeInCorner_Concrete_8x4_C",
+      "recipeName": "Inner Corner Quarter Pipe"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Asphalt_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Asphalt_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Asphalt_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Asphalt_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Asphalt_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Asphalt_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Concrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Concrete_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Concrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Concrete_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Concrete_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_FicsitSet_8x1_01_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_FicsitSet_8x1_01_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_FicsitSet_8x2_01_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_FicsitSet_8x2_01_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_FicsitSet_8x4_01_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_FicsitSet_8x4_01_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_GripMetal_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_GripMetal_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_GripMetal_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_GripMetal_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_GripMetal_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_GripMetal_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_PolishedConcrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_PolishedConcrete_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_PolishedConcrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_PolishedConcrete_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_PolishedConcrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_PolishedConcrete_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    }
+  ],
+  "valid": true,
+  "warnings": [
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeInCorner_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeInCorner_Concrete_8x4_C",
+      "recipeName": "Inner Corner Quarter Pipe"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+      "recipeName": "Inner Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+      "recipeName": "Inner Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+      "recipeName": "Inner Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+      "recipeName": "Outer Corner Extension (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+      "recipeName": "Outer Corner Extension (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+      "recipeName": "Outer Corner Extension (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+      "recipeName": "Half Foundation (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+      "recipeName": "Half Foundation (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+      "recipeName": "Half Foundation (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Asphalt_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Asphalt_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Asphalt_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Asphalt_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Asphalt_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Asphalt_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Concrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Concrete_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Concrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Concrete_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_Concrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_Concrete_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_FicsitSet_8x1_01_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_FicsitSet_8x1_01_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_FicsitSet_8x2_01_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_FicsitSet_8x2_01_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_FicsitSet_8x4_01_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_FicsitSet_8x4_01_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_GripMetal_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_GripMetal_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_GripMetal_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_GripMetal_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_GripMetal_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_GripMetal_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_PolishedConcrete_8x1_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_PolishedConcrete_8x1_C",
+      "recipeName": "Foundation Stairs (1 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_PolishedConcrete_8x2_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_PolishedConcrete_8x2_C",
+      "recipeName": "Foundation Stairs (2 m)"
+    },
+    {
+      "approvedException": true,
+      "buildingRecipe": true,
+      "field": "products",
+      "identifier": "Desc_Stair_PolishedConcrete_8x4_C",
+      "presentInBaseline": true,
+      "recipe": "Recipe_Stair_PolishedConcrete_8x4_C",
+      "recipeName": "Foundation Stairs (4 m)"
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "entries": [
+    {
+      "identifier": "Desc_QuarterPipeInCorner_Concrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeInCorner_Concrete_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Asphalt_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Concrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Ficsit_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_Grip_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x4_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x1_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x2_C"
+    },
+    {
+      "identifier": "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x4_C"
+    },
+    {
+      "identifier": "Desc_Stair_Asphalt_8x1_C",
+      "recipe": "Recipe_Stair_Asphalt_8x1_C"
+    },
+    {
+      "identifier": "Desc_Stair_Asphalt_8x2_C",
+      "recipe": "Recipe_Stair_Asphalt_8x2_C"
+    },
+    {
+      "identifier": "Desc_Stair_Asphalt_8x4_C",
+      "recipe": "Recipe_Stair_Asphalt_8x4_C"
+    },
+    {
+      "identifier": "Desc_Stair_Concrete_8x1_C",
+      "recipe": "Recipe_Stair_Concrete_8x1_C"
+    },
+    {
+      "identifier": "Desc_Stair_Concrete_8x2_C",
+      "recipe": "Recipe_Stair_Concrete_8x2_C"
+    },
+    {
+      "identifier": "Desc_Stair_Concrete_8x4_C",
+      "recipe": "Recipe_Stair_Concrete_8x4_C"
+    },
+    {
+      "identifier": "Desc_Stair_FicsitSet_8x1_01_C",
+      "recipe": "Recipe_Stair_FicsitSet_8x1_01_C"
+    },
+    {
+      "identifier": "Desc_Stair_FicsitSet_8x2_01_C",
+      "recipe": "Recipe_Stair_FicsitSet_8x2_01_C"
+    },
+    {
+      "identifier": "Desc_Stair_FicsitSet_8x4_01_C",
+      "recipe": "Recipe_Stair_FicsitSet_8x4_01_C"
+    },
+    {
+      "identifier": "Desc_Stair_GripMetal_8x1_C",
+      "recipe": "Recipe_Stair_GripMetal_8x1_C"
+    },
+    {
+      "identifier": "Desc_Stair_GripMetal_8x2_C",
+      "recipe": "Recipe_Stair_GripMetal_8x2_C"
+    },
+    {
+      "identifier": "Desc_Stair_GripMetal_8x4_C",
+      "recipe": "Recipe_Stair_GripMetal_8x4_C"
+    },
+    {
+      "identifier": "Desc_Stair_PolishedConcrete_8x1_C",
+      "recipe": "Recipe_Stair_PolishedConcrete_8x1_C"
+    },
+    {
+      "identifier": "Desc_Stair_PolishedConcrete_8x2_C",
+      "recipe": "Recipe_Stair_PolishedConcrete_8x2_C"
+    },
+    {
+      "identifier": "Desc_Stair_PolishedConcrete_8x4_C",
+      "recipe": "Recipe_Stair_PolishedConcrete_8x4_C"
+    }
+  ],
+  "evidence": [
+    "https://satisfactory.wiki.gg/wiki/Foundations",
+    "https://satisfactory.wiki.gg/wiki/Template:DocsBuildings.json?oldid=62020",
+    "https://satisfactory.wiki.gg/wiki/Template:DocsRecipes.json?oldid=62858"
+  ],
+  "reason": "Known construction descriptors missing from both the original bundle and the wiki export; retain existing fallback behavior without inventing metadata.",
+  "schemaVersion": 1
+}

@@ -1,13 +1,16 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../providers/game_data_provider.dart';
 import '../theme/app_theme.dart';
 
-class SettingsScreen extends StatelessWidget {
+class SettingsScreen extends ConsumerWidget {
   const SettingsScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final theme = Theme.of(context);
+    final gameData = ref.watch(gameDataLoadedProvider);
 
     return Scaffold(
       appBar: AppBar(title: const Text('Settings')),
@@ -79,6 +82,24 @@ class SettingsScreen extends StatelessWidget {
                   style: theme.textTheme.bodySmall?.copyWith(
                     color: theme.colorScheme.onSurface.withValues(alpha: 0.6),
                   ),
+                ),
+                const SizedBox(height: 8),
+                gameData.when(
+                  data: (_) {
+                    final manifest = ref.read(gameDataRepositoryProvider).manifest;
+                    final pages = manifest['pages'] as Map<String, dynamic>;
+                    final revisions = ['items', 'buildings', 'recipes'].map((name) {
+                      final page = pages[name] as Map<String, dynamic>;
+                      final date = (page['timestamp'] as String).split('T').first;
+                      return '$name: r${page['revision']} ($date)';
+                    }).join('\n');
+                    return Text(
+                      'Wiki data snapshot\n$revisions\nGame version: ${manifest['gameVersion'] ?? 'unverified'}',
+                      style: theme.textTheme.bodySmall,
+                    );
+                  },
+                  loading: () => const Text('Loading data revision…'),
+                  error: (_, _) => const Text('Data revision unavailable'),
                 ),
               ],
             ),

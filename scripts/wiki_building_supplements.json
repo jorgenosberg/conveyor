@@ -1,0 +1,318 @@
+{
+  "entries": [
+    {
+      "assetPath": "assets/images/Inner_Corner_Quarter_Pipe_(Concrete).webp",
+      "className": "Desc_QuarterPipeInCorner_Concrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeInCorner_Concrete_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Asphalt_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Asphalt_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Concrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Concrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Concrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Concrete_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Ficsit_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Ficsit_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Grip_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Grip_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_Grip_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_Grip_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Inner_Corner_Extension_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x1_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x2_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Asphalt_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Asphalt_4x4_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x1_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x2_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Concrete_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Concrete_4x4_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x1_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x2_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Ficsit_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Ficsit_4x4_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Grip_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x1_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Grip_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x2_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_Grip_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_Grip_4x4_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C"
+    },
+    {
+      "assetPath": "assets/images/Outer_Corner_Extension_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddle_Asphalt_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddle_Asphalt_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Asphalt).webp",
+      "className": "Desc_QuarterPipeMiddle_Asphalt_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Asphalt_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddle_Concrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddle_Concrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Concrete).webp",
+      "className": "Desc_QuarterPipeMiddle_Concrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Concrete_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddle_Ficsit_4x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x1_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddle_Ficsit_4x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x2_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(FICSIT).webp",
+      "className": "Desc_QuarterPipeMiddle_Ficsit_4x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Ficsit_4x4_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddle_Grip_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddle_Grip_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Grip_Metal).webp",
+      "className": "Desc_QuarterPipeMiddle_Grip_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_Grip_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddle_PolishedConcrete_8x1_C",
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddle_PolishedConcrete_8x2_C",
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Half_Foundation_4m_(Coated).webp",
+      "className": "Desc_QuarterPipeMiddle_PolishedConcrete_8x4_C",
+      "recipe": "Recipe_QuarterPipeMiddle_PolishedConcrete_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Asphalt).webp",
+      "className": "Desc_Stair_Asphalt_8x1_C",
+      "recipe": "Recipe_Stair_Asphalt_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Asphalt).webp",
+      "className": "Desc_Stair_Asphalt_8x2_C",
+      "recipe": "Recipe_Stair_Asphalt_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Asphalt).webp",
+      "className": "Desc_Stair_Asphalt_8x4_C",
+      "recipe": "Recipe_Stair_Asphalt_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Concrete).webp",
+      "className": "Desc_Stair_Concrete_8x1_C",
+      "recipe": "Recipe_Stair_Concrete_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Concrete).webp",
+      "className": "Desc_Stair_Concrete_8x2_C",
+      "recipe": "Recipe_Stair_Concrete_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Concrete).webp",
+      "className": "Desc_Stair_Concrete_8x4_C",
+      "recipe": "Recipe_Stair_Concrete_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(FICSIT).webp",
+      "className": "Desc_Stair_FicsitSet_8x1_01_C",
+      "recipe": "Recipe_Stair_FicsitSet_8x1_01_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(FICSIT).webp",
+      "className": "Desc_Stair_FicsitSet_8x2_01_C",
+      "recipe": "Recipe_Stair_FicsitSet_8x2_01_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(FICSIT).webp",
+      "className": "Desc_Stair_FicsitSet_8x4_01_C",
+      "recipe": "Recipe_Stair_FicsitSet_8x4_01_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Grip_Metal).webp",
+      "className": "Desc_Stair_GripMetal_8x1_C",
+      "recipe": "Recipe_Stair_GripMetal_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Grip_Metal).webp",
+      "className": "Desc_Stair_GripMetal_8x2_C",
+      "recipe": "Recipe_Stair_GripMetal_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Grip_Metal).webp",
+      "className": "Desc_Stair_GripMetal_8x4_C",
+      "recipe": "Recipe_Stair_GripMetal_8x4_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Coated).webp",
+      "className": "Desc_Stair_PolishedConcrete_8x1_C",
+      "recipe": "Recipe_Stair_PolishedConcrete_8x1_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Coated).webp",
+      "className": "Desc_Stair_PolishedConcrete_8x2_C",
+      "recipe": "Recipe_Stair_PolishedConcrete_8x2_C"
+    },
+    {
+      "assetPath": "assets/images/Foundation_Stair_4m_(Coated).webp",
+      "className": "Desc_Stair_PolishedConcrete_8x4_C",
+      "recipe": "Recipe_Stair_PolishedConcrete_8x4_C"
+    }
+  ],
+  "evidence": {
+    "page": "Foundations",
+    "revision": 60027
+  },
+  "recipeSource": {
+    "revision": 62858,
+    "title": "Template:DocsRecipes.json"
+  },
+  "schemaVersion": 1
+}

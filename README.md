@@ -36,6 +36,9 @@ dart format .
 
 ## Game assets
 
+See [Updating game data](docs/data-import.md) for the versioned wiki import process.
+It works without installing Satisfactory.
+
 All item/building/recipe data in `assets/data/` and icons in `assets/images/` come from Satisfactory and belong to Coffee Stain Studios. I don't own any of it — it's here so the app is useful. If anyone from Coffee Stain wants something removed, open an issue and I'll take it down.
 
 ## License

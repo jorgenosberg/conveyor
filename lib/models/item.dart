@@ -17,6 +17,8 @@ class GameItem {
   final String fluidColor;
   final bool alienItem;
   final String? assetPath;
+  final bool isSupplemental;
+  final String? wikiPage;
 
   const GameItem({
     required this.className,
@@ -33,10 +35,12 @@ class GameItem {
     required this.fluidColor,
     required this.alienItem,
     this.assetPath,
+    this.isSupplemental = false,
+    this.wikiPage,
   });
 
   String get wikiUrl {
-    final slug = name.replaceAll(' ', '_');
+    final slug = (wikiPage ?? name).replaceAll(' ', '_');
     return 'https://satisfactory.wiki.gg/wiki/$slug';
   }
 
@@ -73,6 +77,8 @@ class GameItem {
       fluidColor: json['fluidColor'] as String? ?? '#ffffff',
       alienItem: json['alienItem'] as bool? ?? false,
       assetPath: assetPath,
+      isSupplemental: json['supplemental'] as bool? ?? false,
+      wikiPage: json['wikiPage'] as String?,
     );
   }
 
@@ -91,7 +97,7 @@ class GameItem {
 class RecipeItem {
   final String className;
   final String name;
-  final int amount;
+  final num amount;
   final GameItem? itemData;
 
   const RecipeItem({
@@ -102,6 +108,7 @@ class RecipeItem {
   });
 
   String get wikiUrl {
+    if (itemData != null) return itemData!.wikiUrl;
     final slug = name.replaceAll(' ', '_');
     return 'https://satisfactory.wiki.gg/wiki/$slug';
   }

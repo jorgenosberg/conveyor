@@ -41,7 +41,7 @@ final filteredItemsProvider = Provider<List<GameItem>>((ref) {
     items = items.where((item) {
       switch (filter) {
         case ItemFilter.solid:
-          return item.form == ItemForm.solid;
+          return !item.isSupplemental && item.form == ItemForm.solid;
         case ItemFilter.liquid:
           return item.form == ItemForm.liquid;
         case ItemFilter.gas:

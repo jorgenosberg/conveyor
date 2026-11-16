@@ -4,7 +4,7 @@ class Recipe {
   final String className;
   final String name;
   final String unlockedBy;
-  final int duration;
+  final num duration;
   final List<RecipeItem> ingredients;
   final List<RecipeItem> products;
   final List<String> producedIn;
@@ -69,7 +69,7 @@ class Recipe {
       className: json['className'] as String,
       name: json['name'] as String,
       unlockedBy: _cleanUnlockedBy(json['unlockedBy'] as String? ?? ''),
-      duration: (json['duration'] as num).toInt(),
+      duration: json['duration'] as num,
       ingredients: _parseItems(json['ingredients'] as List, itemLookup),
       products: _parseItems(json['products'] as List, itemLookup),
       producedIn: (json['producedIn'] as List)
@@ -94,7 +94,7 @@ class Recipe {
       return RecipeItem(
         className: className,
         name: itemData?.name ?? _fallbackName(className),
-        amount: (json['amount'] as num).toInt(),
+        amount: json['amount'] as num,
         itemData: itemData,
       );
     }).toList();

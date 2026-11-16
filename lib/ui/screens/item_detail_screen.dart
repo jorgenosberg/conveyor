@@ -218,8 +218,8 @@ class _ItemStatsCard extends StatelessWidget {
         children: [
           _StatRow(
             icon: Icons.category_outlined,
-            label: 'Form',
-            value: _formLabel(item.form),
+            label: item.isSupplemental ? 'Type' : 'Form',
+            value: item.isSupplemental ? 'Construction part' : _formLabel(item.form),
           ),
           if (item.stackSize > 0) ...[
             const SizedBox(height: 12),

@@ -345,7 +345,7 @@ class _AlternateRecipeFlowCard extends StatelessWidget {
 class _FlowSection extends StatelessWidget {
   final String title;
   final List<RecipeItem> items;
-  final int duration;
+  final num duration;
 
   const _FlowSection({
     required this.title,

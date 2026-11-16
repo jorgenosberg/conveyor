@@ -94,7 +94,7 @@ class ItemListCard extends StatelessWidget {
               ),
             ),
             const SizedBox(width: 8),
-            _FormBadge(form: item.form),
+            if (!item.isSupplemental) _FormBadge(form: item.form),
           ],
         ),
       ),

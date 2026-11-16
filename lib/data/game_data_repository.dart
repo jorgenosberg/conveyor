@@ -8,6 +8,7 @@ class GameDataRepository {
   Map<String, GameItem>? _itemLookup;
   List<Recipe>? _recipes;
   Map<String, String>? _machineNames;
+  Map<String, dynamic> _manifest = {};
 
   Future<void> load() async {
     if (_recipes != null) return;
@@ -17,6 +18,8 @@ class GameDataRepository {
       'assets/data/buildings.json',
     );
     final recipesJson = await rootBundle.loadString('assets/data/recipes.json');
+    final manifestJson = await rootBundle.loadString('assets/data/manifest.json');
+    _manifest = jsonDecode(manifestJson) as Map<String, dynamic>;
 
     _itemLookup = _parseItems(jsonDecode(itemsJson) as Map<String, dynamic>);
     _itemLookup = _parseItems(
@@ -120,6 +123,7 @@ class GameDataRepository {
   }
 
   List<Recipe> get recipes => _recipes ?? [];
+  Map<String, dynamic> get manifest => _manifest;
   Map<String, GameItem> get items => _itemLookup ?? {};
 
   List<Recipe> get productionRecipes =>

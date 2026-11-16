@@ -1,0 +1,706 @@
+{
+  "converter": {
+    "libwebp": "1.6.0",
+    "lossless": true,
+    "method": 6,
+    "pillow": "13.0.0"
+  },
+  "imageInfoSha256": "45cef02f7abc23e436321751a70ed3052efe403f25f4b62ecf6ec0675d9ba421",
+  "images": {
+    "assets/images/Cross_Beam.webp": {
+      "assetSha256": "2d8efaa1d984164ff40663bcb2c5df9b65318cee2496715bbd4f6d272a0d0368",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Cross_Beam.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Cross_Beam.png?80bd59",
+      "wikiFile": "File:Cross Beam.png",
+      "wikiSha1": "80bd593c583694eea9a0cb4881f93060b6a39ece",
+      "wikiTimestamp": "2026-03-27T20:07:01Z"
+    },
+    "assets/images/Explorer_Vehicle_Path.webp": {
+      "assetSha256": "d83b1625399630e10ee6fb0e781daa60c6238d14d5cb44c2872241c31fe931d6",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Explorer_Vehicle_Path.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Explorer_Vehicle_Path.png?73a474",
+      "wikiFile": "File:Explorer Vehicle Path.png",
+      "wikiSha1": "73a47480d48b9b098e15e5f4d7d4c6eefc1fdfa6",
+      "wikiTimestamp": "2026-03-27T20:07:05Z"
+    },
+    "assets/images/FICSMAS_Data_Cartridge.webp": {
+      "assetSha256": "861fe035fcebb09386d4c913a1e818242061103fb076e53731404440bd5577fb",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:FICSMAS_Data_Cartridge.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/FICSMAS_Data_Cartridge.png?945f27",
+      "wikiFile": "File:FICSMAS Data Cartridge.png",
+      "wikiSha1": "945f275d1bec58924eb3ba5f88ffe7acc7861c74",
+      "wikiTimestamp": "2024-12-06T05:18:42Z"
+    },
+    "assets/images/Factory_Cart.webp": {
+      "assetSha256": "b4e3924895bec493b65231fd4fec8c9453c182842ffd09c688681a3d331010af",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Factory_Cart.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Factory_Cart.png?92227b",
+      "wikiFile": "File:Factory Cart.png",
+      "wikiSha1": "92227b821da50133eb5db5bd359f2d96e1d54e90",
+      "wikiTimestamp": "2024-09-10T17:03:54Z"
+    },
+    "assets/images/Factory_Cart_Vehicle_Path.webp": {
+      "assetSha256": "896105874de65e567ce3e36a70ed5ae93cd72ce6440562e810c2ca9ab2995bd8",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Factory_Cart_Vehicle_Path.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Factory_Cart_Vehicle_Path.png?dfff26",
+      "wikiFile": "File:Factory Cart Vehicle Path.png",
+      "wikiSha1": "dfff269f1b37da66d3958679cffd76fdd5585ff6",
+      "wikiTimestamp": "2026-03-27T20:07:06Z"
+    },
+    "assets/images/Fluid_Truck.webp": {
+      "assetSha256": "2c690c496edca4867a4902b2c6f3dd5485434d58f80c36168849f47aeba5f973",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Fluid_Truck.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Fluid_Truck.png?cc1951",
+      "wikiFile": "File:Fluid Truck.png",
+      "wikiSha1": "cc1951aedc815c2c8423e2b4a38d13bcc6e872df",
+      "wikiTimestamp": "2026-03-27T20:07:52Z"
+    },
+    "assets/images/Fluid_Truck_Station.webp": {
+      "assetSha256": "5308a4ed71aeec9ac022ebcdc02f76e189d3499cb329567189f58ad614e2c113",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Fluid_Truck_Station.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Fluid_Truck_Station.png?7cd344",
+      "wikiFile": "File:Fluid Truck Station.png",
+      "wikiSha1": "7cd34498a9b37d4069def668eb71349b7bf81cbb",
+      "wikiTimestamp": "2026-03-27T20:07:07Z"
+    },
+    "assets/images/Foundation_4m_(Coated).webp": {
+      "assetSha256": "5b60ea0f5e523d6c143b064e7dc51b7e73e3bafd33d8917300cd40e692bbee17",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Foundation_4m_(Coated).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Foundation_4m_%28Coated%29.png?cd0326",
+      "wikiFile": "File:Foundation 4m (Coated).png",
+      "wikiSha1": "cd0326a87adca9c61c41f948be4f5f312238824e",
+      "wikiTimestamp": "2023-03-18T16:59:01Z"
+    },
+    "assets/images/Foundation_Stair_4m_(Asphalt).webp": {
+      "assetSha256": "416cc29fba9f29b0e9eba8915a90d45299ac7edd785b93c58d26d1959c968616",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Foundation_Stair_4m_(Asphalt).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Foundation_Stair_4m_%28Asphalt%29.png?c2aab9",
+      "wikiFile": "File:Foundation Stair 4m (Asphalt).png",
+      "wikiSha1": "c2aab9af0f28e57891bc1f114d25501fa0ec0214",
+      "wikiTimestamp": "2025-10-27T14:09:47Z"
+    },
+    "assets/images/Foundation_Stair_4m_(Coated).webp": {
+      "assetSha256": "106805958d04d64da8419d7a7f724b270943e7c1c96c53b2ac20ea6f1fc67dab",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Foundation_Stair_4m_(Coated).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Foundation_Stair_4m_%28Coated%29.png?8c98b8",
+      "wikiFile": "File:Foundation Stair 4m (Coated).png",
+      "wikiSha1": "8c98b85c53e5d7c25820a481b9e2fb7224f9c7ff",
+      "wikiTimestamp": "2025-10-27T14:10:42Z"
+    },
+    "assets/images/Foundation_Stair_4m_(Concrete).webp": {
+      "assetSha256": "69e6eea130d061e0e65f5a2a336ee1b3e0fe41918d69d0faf1a7c4ed150476ed",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Foundation_Stair_4m_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Foundation_Stair_4m_%28Concrete%29.png?922690",
+      "wikiFile": "File:Foundation Stair 4m (Concrete).png",
+      "wikiSha1": "92269068b0643be47778baaae5c6176c69f08735",
+      "wikiTimestamp": "2025-10-27T14:11:16Z"
+    },
+    "assets/images/Foundation_Stair_4m_(FICSIT).webp": {
+      "assetSha256": "81cbb5597c0485f0b2593b7bb62f6925a0d685cb1bd1bc5c3edaf34cb6f6bdff",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Foundation_Stair_4m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Foundation_Stair_4m_%28FICSIT%29.png?d97d00",
+      "wikiFile": "File:Foundation Stair 4m (FICSIT).png",
+      "wikiSha1": "d97d00d866231c8d0a85df9996adaf72ed74d141",
+      "wikiTimestamp": "2025-10-27T14:11:45Z"
+    },
+    "assets/images/Foundation_Stair_4m_(Grip_Metal).webp": {
+      "assetSha256": "ceeb0a679f52711a23badfcc4c9e0f40c4e8099c92406e33ff61b48c383d537f",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Foundation_Stair_4m_(Grip_Metal).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Foundation_Stair_4m_%28Grip_Metal%29.png?a63220",
+      "wikiFile": "File:Foundation Stair 4m (Grip Metal).png",
+      "wikiSha1": "a6322022bb2cf746e9eb98583860c44706e8e2ad",
+      "wikiTimestamp": "2025-10-27T14:12:28Z"
+    },
+    "assets/images/Frame_Window_(FICSIT).webp": {
+      "assetSha256": "a0c31a850aea6dbb80f28196cd58c2826ec4d621065960ce7115f921cccbcd3c",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Frame_Window_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Frame_Window_%28FICSIT%29.png?5bdbd2",
+      "wikiFile": "File:Frame Window (FICSIT).png",
+      "wikiSha1": "5bdbd22017b6c4c09d92c77881625b5b2b8850c1",
+      "wikiTimestamp": "2023-03-18T16:55:59Z"
+    },
+    "assets/images/Geothermal_Generator.webp": {
+      "assetSha256": "f35d762cdf731803eb4f0fafd383141b58baae2521339debe4e11161bb33ef48",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Geothermal_Generator.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Geothermal_Generator.png?8c96b5",
+      "wikiFile": "File:Geothermal Generator.png",
+      "wikiSha1": "8c96b5ede1def3fae15abe2edd642caa7e26dbbe",
+      "wikiTimestamp": "2024-09-10T18:48:04Z"
+    },
+    "assets/images/Glass_Roof_1m.webp": {
+      "assetSha256": "fb6d2c35942192a68d6e6f3109c4d55ed07b3b4981399d4066845a1023b223e9",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Glass_Roof_1m.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Glass_Roof_1m.png?7e2b33",
+      "wikiFile": "File:Glass Roof 1m.png",
+      "wikiSha1": "7e2b3394b0357234e512854da7ea6042923308b9",
+      "wikiTimestamp": "2023-03-18T16:46:01Z"
+    },
+    "assets/images/Golden_Factory_Cart.webp": {
+      "assetSha256": "48cb050085ba1ca32ae1520e676de3aedf7be9cdb97bf33964524362342ab2d0",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Golden_Factory_Cart.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Golden_Factory_Cart.png?6c12b9",
+      "wikiFile": "File:Golden Factory Cart.png",
+      "wikiSha1": "6c12b9e4449b87fb28544426a7571f4b1f55a2cc",
+      "wikiTimestamp": "2024-09-10T17:04:12Z"
+    },
+    "assets/images/Half_Foundation_4m_(Asphalt).webp": {
+      "assetSha256": "faa1db91f158228bc3495278f84171461ee7330354be6f2cd675c9c2f7f37fd1",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Half_Foundation_4m_(Asphalt).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Half_Foundation_4m_%28Asphalt%29.png?87026f",
+      "wikiFile": "File:Half Foundation 4m (Asphalt).png",
+      "wikiSha1": "87026fdc9f54063112133f2bac0796ac5e7a3a37",
+      "wikiTimestamp": "2023-03-18T17:00:38Z"
+    },
+    "assets/images/Half_Foundation_4m_(Coated).webp": {
+      "assetSha256": "d43acdafd296d233ee058f6c42f638930ca4bfb06fae22691cdcd8f436ad28e8",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Half_Foundation_4m_(Coated).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Half_Foundation_4m_%28Coated%29.png?682ebb",
+      "wikiFile": "File:Half Foundation 4m (Coated).png",
+      "wikiSha1": "682ebbf018bc36393e697bcb9ebbe04776cce732",
+      "wikiTimestamp": "2023-03-18T16:53:32Z"
+    },
+    "assets/images/Half_Foundation_4m_(Concrete).webp": {
+      "assetSha256": "caab01b73b4e18a577fe19c173ed96fe7b54e550a0d7f8e0604b714f0efba19c",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Half_Foundation_4m_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Half_Foundation_4m_%28Concrete%29.png?9a347d",
+      "wikiFile": "File:Half Foundation 4m (Concrete).png",
+      "wikiSha1": "9a347d608afe97c07349eba0911dd4cd5600c235",
+      "wikiTimestamp": "2023-03-18T16:49:29Z"
+    },
+    "assets/images/Half_Foundation_4m_(FICSIT).webp": {
+      "assetSha256": "48d005f15f797e59e0b01ae3d1b741e5861602bfa066d8f9af5e3dbe21a827ea",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Half_Foundation_4m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Half_Foundation_4m_%28FICSIT%29.png?7d930b",
+      "wikiFile": "File:Half Foundation 4m (FICSIT).png",
+      "wikiSha1": "7d930b89120f2e15a4f25e3f91fa6ca74a6999bc",
+      "wikiTimestamp": "2023-03-18T16:58:17Z"
+    },
+    "assets/images/Half_Foundation_4m_(Grip_Metal).webp": {
+      "assetSha256": "6ba2f3a32908a0fe05adc3814c34ed640d264fd1e1640d643756c04004eb23d1",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Half_Foundation_4m_(Grip_Metal).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Half_Foundation_4m_%28Grip_Metal%29.png?7f635e",
+      "wikiFile": "File:Half Foundation 4m (Grip Metal).png",
+      "wikiSha1": "7f635e981423b766c28347d4f719477ed7eac7dd",
+      "wikiTimestamp": "2023-03-18T16:55:01Z"
+    },
+    "assets/images/Inner_Corner_Extension_4m_(Asphalt).webp": {
+      "assetSha256": "a2343bbd88f7b584a242fda6be4f6c72dd32a9284b69bda185b721f97d969e77",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Extension_4m_(Asphalt).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Extension_4m_%28Asphalt%29.png?d0a45d",
+      "wikiFile": "File:Inner Corner Extension 4m (Asphalt).png",
+      "wikiSha1": "d0a45d10de3e21dfbdbab0ce79f450f3d8047db1",
+      "wikiTimestamp": "2023-03-18T16:50:18Z"
+    },
+    "assets/images/Inner_Corner_Extension_4m_(Coated).webp": {
+      "assetSha256": "94f450bff47359de2dc17947d98b3603d2726811d554e82e2b12c449509e725e",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Extension_4m_(Coated).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Extension_4m_%28Coated%29.png?d9f33c",
+      "wikiFile": "File:Inner Corner Extension 4m (Coated).png",
+      "wikiSha1": "d9f33c40bfec6eac5e4b9ce47cf68955e2c35809",
+      "wikiTimestamp": "2023-03-18T16:58:31Z"
+    },
+    "assets/images/Inner_Corner_Extension_4m_(Concrete).webp": {
+      "assetSha256": "5850261385a6fde548eb24c866396c2044149955dd372b14761e0fa26330a8a7",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Extension_4m_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Extension_4m_%28Concrete%29.png?2c5387",
+      "wikiFile": "File:Inner Corner Extension 4m (Concrete).png",
+      "wikiSha1": "2c53874ec771a4d1dbbcf9382741d8615596d3a6",
+      "wikiTimestamp": "2023-03-18T16:50:29Z"
+    },
+    "assets/images/Inner_Corner_Extension_4m_(FICSIT).webp": {
+      "assetSha256": "2d76e7305090fd5cdb24b99e6dd6b4faa6d0a6bc11c987bf3a91ec51684815f7",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Extension_4m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Extension_4m_%28FICSIT%29.png?686ebc",
+      "wikiFile": "File:Inner Corner Extension 4m (FICSIT).png",
+      "wikiSha1": "686ebca9b8c81f0c397c2e91ddb84133272b84d1",
+      "wikiTimestamp": "2023-03-18T17:00:13Z"
+    },
+    "assets/images/Inner_Corner_Extension_4m_(Grip_Metal).webp": {
+      "assetSha256": "274419182e784519cf98dc2bb1feb97cba83c1198c5e83e4d7c0cf89fe24514f",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Extension_4m_(Grip_Metal).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Extension_4m_%28Grip_Metal%29.png?5ffd26",
+      "wikiFile": "File:Inner Corner Extension 4m (Grip Metal).png",
+      "wikiSha1": "5ffd2668522e2023e4afc40a43858eb206ebf4c3",
+      "wikiTimestamp": "2023-03-18T16:47:44Z"
+    },
+    "assets/images/Inner_Corner_Quarter_Pipe_(Concrete).webp": {
+      "assetSha256": "471f4c2d8f05b9b4e56dd481e1922bcff345bbd151476ba96dd410c9b0b762d0",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Quarter_Pipe_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Quarter_Pipe_%28Concrete%29.png?e4408b",
+      "wikiFile": "File:Inner Corner Quarter Pipe (Concrete).png",
+      "wikiSha1": "e4408b67eb067c981ac7c9cfe51c61a96272c88e",
+      "wikiTimestamp": "2023-03-18T16:58:10Z"
+    },
+    "assets/images/Inner_Corner_Roof_1m_(FICSIT).webp": {
+      "assetSha256": "8d30bc98df4d652d47393ca908dd0f079bb760f77a22a915be89819154c60fa9",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_1m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_1m_%28FICSIT%29.png?68f2c6",
+      "wikiFile": "File:Inner Corner Roof 1m (FICSIT).png",
+      "wikiSha1": "68f2c6eb546fb3cffb769c58973deb4f50a47212",
+      "wikiTimestamp": "2023-03-18T16:54:26Z"
+    },
+    "assets/images/Inner_Corner_Roof_1m_(Glass).webp": {
+      "assetSha256": "e57d8b1fe64af53d0682eff9e173978d489638253d8984aa94e14f3a31c15f96",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_1m_(Glass).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_1m_%28Glass%29.png?fceb3d",
+      "wikiFile": "File:Inner Corner Roof 1m (Glass).png",
+      "wikiSha1": "fceb3df5437db0584f2a0807f7a7582a201eec7f",
+      "wikiTimestamp": "2023-03-18T16:46:22Z"
+    },
+    "assets/images/Inner_Corner_Roof_1m_(Steel).webp": {
+      "assetSha256": "e655924d063cfa41d63775408dcc0aa51e0318dcb4fe6847a771cf177751b322",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_1m_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_1m_%28Steel%29.png?4be1a5",
+      "wikiFile": "File:Inner Corner Roof 1m (Steel).png",
+      "wikiSha1": "4be1a519588781dde28d27045996ff525e771af6",
+      "wikiTimestamp": "2023-03-18T16:48:34Z"
+    },
+    "assets/images/Inner_Corner_Roof_1m_(Tar).webp": {
+      "assetSha256": "03a3c4a3737d572992ac1c04929fedfb90f39f9d4ab209afa3b36ca37d9e9d70",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_1m_(Tar).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_1m_%28Tar%29.png?deac8c",
+      "wikiFile": "File:Inner Corner Roof 1m (Tar).png",
+      "wikiSha1": "deac8c95b74521701a0b020c84d6f63b3c0cf049",
+      "wikiTimestamp": "2023-03-18T17:01:55Z"
+    },
+    "assets/images/Inner_Corner_Roof_2m_(FICSIT).webp": {
+      "assetSha256": "7819f679c1726f22d89369155b9f5b53c9111a79fd21837a6935e89ad2cb8d36",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_2m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_2m_%28FICSIT%29.png?dcf98c",
+      "wikiFile": "File:Inner Corner Roof 2m (FICSIT).png",
+      "wikiSha1": "dcf98cea43e2a3cb18f0310f118ed66ab360db8b",
+      "wikiTimestamp": "2023-03-18T16:58:23Z"
+    },
+    "assets/images/Inner_Corner_Roof_2m_(Glass).webp": {
+      "assetSha256": "fecb8946120659f673c0a43a56ad614eb9e0dba5df1491f9d766e88112c57951",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_2m_(Glass).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_2m_%28Glass%29.png?deae19",
+      "wikiFile": "File:Inner Corner Roof 2m (Glass).png",
+      "wikiSha1": "deae1967a3f4191e7f977482600fef66f9359d59",
+      "wikiTimestamp": "2023-03-18T16:54:46Z"
+    },
+    "assets/images/Inner_Corner_Roof_2m_(Steel).webp": {
+      "assetSha256": "06db37c96e70865d940ae206cea1a038679639934897313891973db69bb0c5ce",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_2m_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_2m_%28Steel%29.png?3897b1",
+      "wikiFile": "File:Inner Corner Roof 2m (Steel).png",
+      "wikiSha1": "3897b15b48343842ce1c6e842099d12100629f2b",
+      "wikiTimestamp": "2023-03-18T16:47:47Z"
+    },
+    "assets/images/Inner_Corner_Roof_2m_(Tar).webp": {
+      "assetSha256": "4d383da40e9e1b38251960bcf2a94be635cfe052ebb497690f85ecef2102c7bd",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_2m_(Tar).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_2m_%28Tar%29.png?c64582",
+      "wikiFile": "File:Inner Corner Roof 2m (Tar).png",
+      "wikiSha1": "c64582a1f22abb72eafe43ef3548811b83c5f077",
+      "wikiTimestamp": "2023-03-18T17:01:58Z"
+    },
+    "assets/images/Inner_Corner_Roof_4m_(FICSIT).webp": {
+      "assetSha256": "dbf0a9991b4c30fa34ae251882de14dcd2908a730e9cb771eb1f35dc60b5ec88",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_4m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_4m_%28FICSIT%29.png?bd876d",
+      "wikiFile": "File:Inner Corner Roof 4m (FICSIT).png",
+      "wikiSha1": "bd876d30a4197c0d36af165e1c6ad918f3feefc9",
+      "wikiTimestamp": "2023-03-18T16:48:16Z"
+    },
+    "assets/images/Inner_Corner_Roof_4m_(Glass).webp": {
+      "assetSha256": "b4d5547cc9391c102c286008edb607646029c9e7e9c98338e353cfe0f7877648",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_4m_(Glass).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_4m_%28Glass%29.png?e876f4",
+      "wikiFile": "File:Inner Corner Roof 4m (Glass).png",
+      "wikiSha1": "e876f453656690d0e41063878c3f004d25b6afbf",
+      "wikiTimestamp": "2023-03-18T16:59:51Z"
+    },
+    "assets/images/Inner_Corner_Roof_4m_(Steel).webp": {
+      "assetSha256": "82d7ab040769ac469c3f664583bcbca91096815a90e098410674175598af536c",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_4m_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_4m_%28Steel%29.png?29182d",
+      "wikiFile": "File:Inner Corner Roof 4m (Steel).png",
+      "wikiSha1": "29182ded86c860fc15375e605bc609f5f43276c9",
+      "wikiTimestamp": "2023-03-18T16:47:32Z"
+    },
+    "assets/images/Inner_Corner_Roof_4m_(Tar).webp": {
+      "assetSha256": "acf71a3e15f50d4f7f29fdf42fe540c195c53bad45761c9ec75161f1d5f7e13b",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inner_Corner_Roof_4m_(Tar).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inner_Corner_Roof_4m_%28Tar%29.png?468502",
+      "wikiFile": "File:Inner Corner Roof 4m (Tar).png",
+      "wikiSha1": "4685021a3012627a873160ee203016dc218b562a",
+      "wikiTimestamp": "2023-03-18T16:46:33Z"
+    },
+    "assets/images/Inv._Down_Corner_4m_(Asphalt).webp": {
+      "assetSha256": "551c3a41855ad1cd9c7ddbda79003f9dc1dc458dc471acac8b9ac29a85b9e2a3",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Inv._Down_Corner_4m_(Asphalt).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Inv._Down_Corner_4m_%28Asphalt%29.png?b8ab59",
+      "wikiFile": "File:Inv. Down Corner 4m (Asphalt).png",
+      "wikiSha1": "b8ab598a8c1d285f3611b440f1799028460f015b",
+      "wikiTimestamp": "2023-03-18T16:53:21Z"
+    },
+    "assets/images/Outer_Corner_Extension_4m_(Asphalt).webp": {
+      "assetSha256": "886c17082e370f0f309a045fb61635aa9f43eb7868b1e83f95a59a1e46e4f30d",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Extension_4m_(Asphalt).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Extension_4m_%28Asphalt%29.png?adfa88",
+      "wikiFile": "File:Outer Corner Extension 4m (Asphalt).png",
+      "wikiSha1": "adfa880e077fc6e520d02a86e2425c6135ed21a0",
+      "wikiTimestamp": "2023-03-18T16:58:02Z"
+    },
+    "assets/images/Outer_Corner_Extension_4m_(Coated).webp": {
+      "assetSha256": "f18cab93f36f541186385235dc61183f1eec052efe4e615524cc6c2e5209fbc7",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Extension_4m_(Coated).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Extension_4m_%28Coated%29.png?951783",
+      "wikiFile": "File:Outer Corner Extension 4m (Coated).png",
+      "wikiSha1": "095178304a529474ec5b276a78aa0cbd047fe13d",
+      "wikiTimestamp": "2023-03-18T16:55:10Z"
+    },
+    "assets/images/Outer_Corner_Extension_4m_(Concrete).webp": {
+      "assetSha256": "d50effa18d493a57079ec70ef0498d6335d6b540ce87b755800ed296aaae0904",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Extension_4m_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Extension_4m_%28Concrete%29.png?f666ad",
+      "wikiFile": "File:Outer Corner Extension 4m (Concrete).png",
+      "wikiSha1": "f666ad7d488928c0363cf6c49bafa864c610dce8",
+      "wikiTimestamp": "2023-03-18T17:01:05Z"
+    },
+    "assets/images/Outer_Corner_Extension_4m_(FICSIT).webp": {
+      "assetSha256": "d79f30babaa86c838935f427e94752a06797f13e3a612b0cd9e80c95fa971024",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Extension_4m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Extension_4m_%28FICSIT%29.png?b1be1e",
+      "wikiFile": "File:Outer Corner Extension 4m (FICSIT).png",
+      "wikiSha1": "b1be1eac923ded780de304a1a531357563c242e5",
+      "wikiTimestamp": "2023-03-18T17:00:14Z"
+    },
+    "assets/images/Outer_Corner_Extension_4m_(Grip_Metal).webp": {
+      "assetSha256": "8736585ba3695f2bebda64eba812b7881093d3a8e66c428ccafff68a379ac289",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Extension_4m_(Grip_Metal).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Extension_4m_%28Grip_Metal%29.png?aaef57",
+      "wikiFile": "File:Outer Corner Extension 4m (Grip Metal).png",
+      "wikiSha1": "aaef5781e37bc10ff75a956aeb9d84bbe5efca56",
+      "wikiTimestamp": "2023-03-18T16:46:32Z"
+    },
+    "assets/images/Outer_Corner_Roof_1m_(FICSIT).webp": {
+      "assetSha256": "93e199b1153995cfdd200f106d17c4b3c5abca1d3e698985714157e29c0b5cc1",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_1m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_1m_%28FICSIT%29.png?b484c9",
+      "wikiFile": "File:Outer Corner Roof 1m (FICSIT).png",
+      "wikiSha1": "b484c98e565ca135428e74418190d461cd46049c",
+      "wikiTimestamp": "2023-03-18T16:46:06Z"
+    },
+    "assets/images/Outer_Corner_Roof_1m_(Glass).webp": {
+      "assetSha256": "0c5adb65f49b34f35b5fafc73250a104e2ca52c9a3fb47bff899e9007c0da4fc",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_1m_(Glass).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_1m_%28Glass%29.png?3d1e7c",
+      "wikiFile": "File:Outer Corner Roof 1m (Glass).png",
+      "wikiSha1": "3d1e7c372c904165af7cdaaefb3b35a607748d56",
+      "wikiTimestamp": "2023-03-18T16:44:43Z"
+    },
+    "assets/images/Outer_Corner_Roof_1m_(Steel).webp": {
+      "assetSha256": "0009ba2132e37eefdedf6e786cf61a1dfb387477a20b7d823f9d364a83b6009b",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_1m_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_1m_%28Steel%29.png?a7d2fe",
+      "wikiFile": "File:Outer Corner Roof 1m (Steel).png",
+      "wikiSha1": "a7d2fe0c7c34eb390685bce5975352e85785b518",
+      "wikiTimestamp": "2023-03-18T16:47:45Z"
+    },
+    "assets/images/Outer_Corner_Roof_1m_(Tar).webp": {
+      "assetSha256": "04c901eb3903184930ff5dbba0b411f68abd23506ee98a5be366a9ceb191e1bc",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_1m_(Tar).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_1m_%28Tar%29.png?37432b",
+      "wikiFile": "File:Outer Corner Roof 1m (Tar).png",
+      "wikiSha1": "37432be3e2b49e2138494ed67e0347e8f128f8f2",
+      "wikiTimestamp": "2023-03-18T16:56:32Z"
+    },
+    "assets/images/Outer_Corner_Roof_2m_(FICSIT).webp": {
+      "assetSha256": "e920e5bda4dfecfa0c8e816d81affd247793375482dde4036149cf4fabb70a8b",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_2m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_2m_%28FICSIT%29.png?58cec1",
+      "wikiFile": "File:Outer Corner Roof 2m (FICSIT).png",
+      "wikiSha1": "58cec173a3cbf6801839c65b79a1c5d2d2d5408c",
+      "wikiTimestamp": "2023-03-18T16:56:56Z"
+    },
+    "assets/images/Outer_Corner_Roof_2m_(Glass).webp": {
+      "assetSha256": "13cc8a0d2becd8441a6b397bbba19b26ca15f9d8ccba664612d8bce17045f3ce",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_2m_(Glass).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_2m_%28Glass%29.png?9e5834",
+      "wikiFile": "File:Outer Corner Roof 2m (Glass).png",
+      "wikiSha1": "9e5834f12bf41b9581ce57f6da7ca216b165f0e0",
+      "wikiTimestamp": "2023-03-18T16:51:50Z"
+    },
+    "assets/images/Outer_Corner_Roof_2m_(Steel).webp": {
+      "assetSha256": "21925e93efaf7d4a03abe1f6e503a9a140436500e43c133ccf566f276b09b380",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_2m_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_2m_%28Steel%29.png?da8d9a",
+      "wikiFile": "File:Outer Corner Roof 2m (Steel).png",
+      "wikiSha1": "da8d9ab3b288759f83ddfcc58d5f106e46fbc04d",
+      "wikiTimestamp": "2023-03-18T16:54:55Z"
+    },
+    "assets/images/Outer_Corner_Roof_2m_(Tar).webp": {
+      "assetSha256": "285ba1a3b2e9a1854104035c98e9b3a6d1023a562aa9ce0599eec29857d917c4",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_2m_(Tar).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_2m_%28Tar%29.png?624136",
+      "wikiFile": "File:Outer Corner Roof 2m (Tar).png",
+      "wikiSha1": "624136fa0a9999ed262a594ea22309fd228ba632",
+      "wikiTimestamp": "2023-03-18T16:57:26Z"
+    },
+    "assets/images/Outer_Corner_Roof_4m_(FICSIT).webp": {
+      "assetSha256": "55a1da331f31d2912030c819ba26621819d74e15c5663d959384f44bc9a94a2e",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_4m_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_4m_%28FICSIT%29.png?42fe72",
+      "wikiFile": "File:Outer Corner Roof 4m (FICSIT).png",
+      "wikiSha1": "42fe7241f442989cc698d94037b64347a018c64c",
+      "wikiTimestamp": "2023-03-18T16:47:37Z"
+    },
+    "assets/images/Outer_Corner_Roof_4m_(Glass).webp": {
+      "assetSha256": "bfc8b9d776d4a2e0b28e96a21877ada4adf2ec9cec68e6e48a064ec5ceec56e5",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_4m_(Glass).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_4m_%28Glass%29.png?441735",
+      "wikiFile": "File:Outer Corner Roof 4m (Glass).png",
+      "wikiSha1": "441735464db007d9453c75a52277cef6a298a55d",
+      "wikiTimestamp": "2023-03-18T16:50:50Z"
+    },
+    "assets/images/Outer_Corner_Roof_4m_(Steel).webp": {
+      "assetSha256": "ae921728f212386935d6246f0fee11b3a6c16269effe8de626c1166d1ad2e89b",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_4m_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_4m_%28Steel%29.png?2a8a24",
+      "wikiFile": "File:Outer Corner Roof 4m (Steel).png",
+      "wikiSha1": "2a8a249a4e0634c46bd2f799d0527e192ec63b9a",
+      "wikiTimestamp": "2023-03-18T16:56:01Z"
+    },
+    "assets/images/Outer_Corner_Roof_4m_(Tar).webp": {
+      "assetSha256": "4c007a9e564090e966ef1ee4244555201e8816294a3d805fb7a4a5053c67124a",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Outer_Corner_Roof_4m_(Tar).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Outer_Corner_Roof_4m_%28Tar%29.png?1a8173",
+      "wikiFile": "File:Outer Corner Roof 4m (Tar).png",
+      "wikiSha1": "1a8173ddaee3e2e5c0ce4d5ed7c154d4981e253d",
+      "wikiTimestamp": "2023-03-18T16:44:43Z"
+    },
+    "assets/images/Pipeline_T-Junction.webp": {
+      "assetSha256": "542ccba37b1578db52833c433f5f8b15d168e0de28483a7d4a196b25784e25f3",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Pipeline_T-Junction.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Pipeline_T-Junction.png?80e58c",
+      "wikiFile": "File:Pipeline T-Junction.png",
+      "wikiSha1": "80e58cf9346dfef0ab16e66c0efe08a712fd7a46",
+      "wikiTimestamp": "2026-03-27T20:07:08Z"
+    },
+    "assets/images/Ramp_4m_(Asphalt).webp": {
+      "assetSha256": "af3ad810899644f8fdd7395c5bbe6a4ee60d347f0489c4beacd1707c05d465aa",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Ramp_4m_(Asphalt).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Ramp_4m_%28Asphalt%29.png?71b03d",
+      "wikiFile": "File:Ramp 4m (Asphalt).png",
+      "wikiSha1": "71b03df121d45506e4ad8eb442cf8fa20b88fb14",
+      "wikiTimestamp": "2023-03-18T16:54:29Z"
+    },
+    "assets/images/Ramp_4m_(Coated).webp": {
+      "assetSha256": "1aa1e1a4d6cf57bb29487fad2f7a888c898a4eff9123661325e6efba3786d455",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Ramp_4m_(Coated).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Ramp_4m_%28Coated%29.png?acb9e1",
+      "wikiFile": "File:Ramp 4m (Coated).png",
+      "wikiSha1": "acb9e1d16c8557096c0f6abdf8059c2eb5151636",
+      "wikiTimestamp": "2023-03-18T16:55:40Z"
+    },
+    "assets/images/Ramp_4m_(Concrete).webp": {
+      "assetSha256": "158a659b0092286dc324613b0a66dc462852cb91026f14e8b788e8763d100860",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Ramp_4m_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Ramp_4m_%28Concrete%29.png?a439cb",
+      "wikiFile": "File:Ramp 4m (Concrete).png",
+      "wikiSha1": "a439cba29584802ae881a5e89c9f9d19e6646937",
+      "wikiTimestamp": "2023-03-18T17:00:46Z"
+    },
+    "assets/images/Ramp_4m_(Grip_Metal).webp": {
+      "assetSha256": "d548a03b8a8a26b6ecb5428cf7bbac1f17baf4384061bdcd3388884018586a17",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Ramp_4m_(Grip_Metal).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Ramp_4m_%28Grip_Metal%29.png?3e66c8",
+      "wikiFile": "File:Ramp 4m (Grip Metal).png",
+      "wikiSha1": "3e66c8386562ac4f83fca85c7874e838dc49b4e2",
+      "wikiTimestamp": "2023-03-18T16:48:08Z"
+    },
+    "assets/images/Reinforced_Window_(FICSIT).webp": {
+      "assetSha256": "17358ea3bbee958def6cd08c70e6bf05017a17df76188c708999f53f95498e45",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Reinforced_Window_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Reinforced_Window_%28FICSIT%29.png?254304",
+      "wikiFile": "File:Reinforced Window (FICSIT).png",
+      "wikiSha1": "02543043205c54171f174812f62ae43040775f0b",
+      "wikiTimestamp": "2023-03-18T16:50:53Z"
+    },
+    "assets/images/Road_Barrier.webp": {
+      "assetSha256": "582ae2b24a1a42f53599bd5175ef83cb3b76aa5fe7c63de26201ff2214573b17",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Road_Barrier.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Road_Barrier.png?c58bc7",
+      "wikiFile": "File:Road Barrier.png",
+      "wikiSha1": "c58bc76cf77d1ca184967f07520b6e757853c302",
+      "wikiTimestamp": "2024-09-10T18:49:53Z"
+    },
+    "assets/images/Roll_Up_Gate_(Concrete).webp": {
+      "assetSha256": "88003392e1bb6e16d4807884f4652ecf422400c4ebb09795610e0ac64e5b01c4",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Roll-Up_Gate_(Concrete).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Roll-Up_Gate_%28Concrete%29.png?81c2d4",
+      "wikiFile": "File:Roll-Up Gate (Concrete).png",
+      "wikiSha1": "81c2d464c5cb4cde4266def5e01fad087629be55",
+      "wikiTimestamp": "2025-04-02T21:17:37Z"
+    },
+    "assets/images/Roll_Up_Gate_(FICSIT).webp": {
+      "assetSha256": "ecd631b507557bd5bc85ce140062e7265fce4f4b8ef05f546d7585dcfb0e9e96",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Roll-Up_Gate_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Roll-Up_Gate_%28FICSIT%29.png?a42ae8",
+      "wikiFile": "File:Roll-Up Gate (FICSIT).png",
+      "wikiSha1": "a42ae8cf5369fcce6b20c0c06e8c69e075d53bd6",
+      "wikiTimestamp": "2025-04-02T21:17:39Z"
+    },
+    "assets/images/Roll_Up_Gate_(Steel).webp": {
+      "assetSha256": "8b78afc92ebf612c0f95284df1e86df7e6d371f07360503f99b281ca0256c10c",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Roll-Up_Gate_(Steel).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Roll-Up_Gate_%28Steel%29.png?7a36dc",
+      "wikiFile": "File:Roll-Up Gate (Steel).png",
+      "wikiSha1": "7a36dc6b8e6d8fdf6ca406410389c345f7ee2665",
+      "wikiTimestamp": "2025-04-02T21:17:40Z"
+    },
+    "assets/images/SPWN.webp": {
+      "assetSha256": "a6a89648db4d79da42139367168260aa0a2810f6f7e98e1496dd8661c47af21d",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:SPWN.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/SPWN.png?35fcd6",
+      "wikiFile": "File:SPWN.png",
+      "wikiSha1": "35fcd6149acd5075ac0290af1535c9a334af2415",
+      "wikiTimestamp": "2026-03-27T20:07:09Z"
+    },
+    "assets/images/Single_Window_(FICSIT).webp": {
+      "assetSha256": "43739b70f8c46df0b99142d75773c39c2122cd10068236a216d372e46c1a2259",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Single_Window_(FICSIT).png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Single_Window_%28FICSIT%29.png?a1560e",
+      "wikiFile": "File:Single Window (FICSIT).png",
+      "wikiSha1": "a1560ea9f2d035b922bd2a7997cb90516b5c9582",
+      "wikiTimestamp": "2023-03-18T16:49:11Z"
+    },
+    "assets/images/Tractor_Vehicle_Path.webp": {
+      "assetSha256": "27b61c8a79471f5ea6dbca4427290b8846b76e50b7fe61f5ca4e9ec693f311dc",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Tractor_Vehicle_Path.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Tractor_Vehicle_Path.png?c41065",
+      "wikiFile": "File:Tractor Vehicle Path.png",
+      "wikiSha1": "c41065c4624432b58f4df3ed220280a008424d38",
+      "wikiTimestamp": "2026-03-27T20:07:10Z"
+    },
+    "assets/images/Truck_Vehicle_Path.webp": {
+      "assetSha256": "ed31efca6210330be8ca6079ea32832c8f89cd962c2a36d85b6da1a9c2144623",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Truck_Vehicle_Path.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Truck_Vehicle_Path.png?4d9f8c",
+      "wikiFile": "File:Truck Vehicle Path.png",
+      "wikiSha1": "4d9f8c066564672fa0e31bdeca4b7884b233fcb0",
+      "wikiTimestamp": "2026-03-27T20:07:12Z"
+    },
+    "assets/images/Universal_Vehicle_Path.webp": {
+      "assetSha256": "2e4f47c638c720fadc1ad209fc6719a20ad1255944b3c2510413c60f95878459",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Universal_Vehicle_Path.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Universal_Vehicle_Path.png?513623",
+      "wikiFile": "File:Universal Vehicle Path.png",
+      "wikiSha1": "51362360a80b37cf6cd286a4f3e07b6b5a2a03a6",
+      "wikiTimestamp": "2026-03-27T20:07:13Z"
+    },
+    "assets/images/Walkway_Crossing.webp": {
+      "assetSha256": "0fa5080c0f2b2b299df0ddeaded9e54f67fe7beeee5c9b46cd6d96431562768e",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Walkway_Crossing.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Walkway_Crossing.png?63a5b6",
+      "wikiFile": "File:Walkway Crossing.png",
+      "wikiSha1": "063a5b628057db6f7a4d907d1e7e623adc239156",
+      "wikiTimestamp": "2023-03-18T16:51:26Z"
+    },
+    "assets/images/Walkway_Straight.webp": {
+      "assetSha256": "dd233fb6f4fc5989ace4a98e0aeb309cf95c6c367989963b54ab29e2519e5ce8",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Walkway_Straight.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Walkway_Straight.png?a12464",
+      "wikiFile": "File:Walkway Straight.png",
+      "wikiSha1": "a12464fa650daa3c33f4c395791686bf2f504d5f",
+      "wikiTimestamp": "2023-03-18T16:52:11Z"
+    },
+    "assets/images/Walkway_T-Crossing.webp": {
+      "assetSha256": "55a2f9868c577fe41ae13b34c39e8049323773d0725f8710b1b8de7d781a6d30",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Walkway_T-Crossing.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Walkway_T-Crossing.png?2bb3a9",
+      "wikiFile": "File:Walkway T-Crossing.png",
+      "wikiSha1": "2bb3a9c32f820e04db7d576dcded7058431d3089",
+      "wikiTimestamp": "2023-03-18T16:53:42Z"
+    },
+    "assets/images/Walkway_Turn.webp": {
+      "assetSha256": "857eb083d0502b0fc41b23d581713c5fecd2e27bcf6a3c5d0336e2d9e9f23398",
+      "descriptionUrl": "https://satisfactory.wiki.gg/wiki/File:Walkway_Turn.png",
+      "kind": "existing",
+      "url": "https://satisfactory.wiki.gg/images/Walkway_Turn.png?5c0cd1",
+      "wikiFile": "File:Walkway Turn.png",
+      "wikiSha1": "5c0cd12e7357422a580fe2d419d5fca6c81113dc",
+      "wikiTimestamp": "2023-03-18T16:47:43Z"
+    }
+  },
+  "mappingSha256": "990f3f86e028cb984934df2cf18d08d65b36377297006a80ae6bbab24474c569",
+  "schemaVersion": 1
+}

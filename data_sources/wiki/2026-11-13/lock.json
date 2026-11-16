@@ -1,0 +1,30 @@
+{
+  "branch": "stable",
+  "files": {
+    "asset_paths.json": "8d423a6c1b830ca6a9c3348e46d4aee885402e1d165e77a1ba3077b3ee3fe5a9",
+    "reference_exceptions.json": "55ddb1bfc9bc65db4bd93a14511e7d604922a71e4328eaeaf4b137e06aa19b14",
+    "response.json": "e88d03404dc92df6ef7c9944596c00c9adcc45272f453305fdf481064d87b2e4"
+  },
+  "gameVersion": null,
+  "includesSeasonalContent": true,
+  "language": "en",
+  "pages": {
+    "buildings": {
+      "revision": 62020,
+      "timestamp": "2026-06-02T19:01:27Z",
+      "title": "Template:DocsBuildings.json"
+    },
+    "items": {
+      "revision": 62019,
+      "timestamp": "2026-06-02T19:00:53Z",
+      "title": "Template:DocsItems.json"
+    },
+    "recipes": {
+      "revision": 62858,
+      "timestamp": "2026-09-01T22:07:18Z",
+      "title": "Template:DocsRecipes.json"
+    }
+  },
+  "schemaVersion": 1,
+  "source": "https://satisfactory.wiki.gg/api.php"
+}
